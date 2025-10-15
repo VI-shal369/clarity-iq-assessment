@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Clarity IQ Assessment</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>The Clarity IQ Assessment</h1>
+
+        <div id="age-section">
+            <p>Enter your age to begin:</p>
+            <input type="number" id="age" placeholder="Enter your age">
+            <button onclick="startTest()">Start Test</button>
+        </div>
+
+        <div id="quiz-section" class="hidden">
+            <h2 id="question-text"></h2>
+            <div id="options"></div>
+            <button id="next-btn" onclick="nextQuestion()">Next</button>
+        </div>
+
+        <div id="result-section" class="hidden">
+            <h2>Your IQ Result</h2>
+            <p id="score"></p>
+            <p id="classification"></p>
+            <button onclick="restart()">Restart</button>
+        </div>
+        
+        <p class="credit">Made by <span>NIKITA SHINDE</span></p>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
